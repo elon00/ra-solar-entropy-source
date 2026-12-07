@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms ra_solar_entropy_source_reentrancy_blocked
+#print axioms ra_solar_entropy_source_underpaid_rejected
+#print axioms ra_solar_entropy_source_zero_owner_rejected
+#print axioms ra_solar_entropy_source_mint_preserves_cap
+#print axioms ra_solar_entropy_source_mint_conserves_supply_diff
+end LeanVerify
